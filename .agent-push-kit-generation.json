@@ -1,0 +1,15 @@
+{
+  "apiVersion": "0.1.0",
+  "generatorVersion": "7.24.0",
+  "id": "elixir",
+  "language": "Elixir",
+  "generator": "elixir",
+  "stability": "stable",
+  "repository": "JustinBStrong/agent-push-kit-elixir",
+  "properties": {
+    "packageName": "agent_push_kit",
+    "packageVersion": "0.1.0",
+    "invokerPackage": "AgentPushKit",
+    "licenseName": "MIT"
+  }
+}
